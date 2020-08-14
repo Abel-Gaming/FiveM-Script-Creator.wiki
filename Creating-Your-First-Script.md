@@ -34,4 +34,4 @@ For this script, we will be creating a script that shows your YouTube channel na
 13. You are now ready to export your script. Do so by going to File > Compile Mod > **Name your mod when the save dialog appears, but be sure to put .net after the name. Please note that the name cannot contain spaces.**
 ![](https://i.imgur.com/jvUOegU.png)
 
-14. Click save. You have created your mod. The code for the __resource.lua and the code for the project can be found in the code section of this Github in the folder, "Creating Your First Script"
+14. Click save. You have created your mod. The code for the __resource.lua and the code for the project can be found in the code section of this Github in the folder, "[Creating Your First Script](https://github.com/Abel-Gaming/FiveM-Script-Creator/tree/master/Creating%20Your%20First%20Script)"
