@@ -10,7 +10,7 @@ For this script, we will be creating a script that shows your YouTube channel na
 4. Place your cursor on line 14, below "Tick += OnTick", like in the image below
 ![](https://i.imgur.com/NYfrrDv.png)
 
-5. Next, at the top, click "Insert" then "Register Command". You will notice some code has been placed on the editor. You might also get a notification box like the following: 
+5. Next, at the top, click "Insert" then "Register Command". You will notice some code has been placed on the editor. You might also get a notification box like the following:                                              
 ![](https://i.imgur.com/AhDbeD3.png)
 
 6. Press "OK" on the notification box
