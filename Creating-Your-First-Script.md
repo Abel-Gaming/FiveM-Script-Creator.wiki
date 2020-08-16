@@ -15,7 +15,7 @@ For this script, we will be creating a script that shows your YouTube channel na
 
 6. Press "OK" on the notification box
 
-7. Directly below the closing main bracket, paste the code that has been copied to your clipboard (CONTROL + V). Your editor should not look like this
+7. Directly below the closing main bracket, paste the code that has been copied to your clipboard (CONTROL + V). Your editor should now look like this
 ![](https://i.imgur.com/M3y6tcT.png)
 
 8. Clean up and format the code if you wish. This will help keep your work organized. Make sure all code is tabbed properly. [THIS STEP IS OPTIONAL]
