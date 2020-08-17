@@ -35,3 +35,5 @@ For this script, we will be creating a script that shows your YouTube channel na
 ![](https://i.imgur.com/jvUOegU.png)
 
 14. Click save. You have created your mod. The code for the __resource.lua and the code for the project can be found in the code section of this Github in the folder, "[Creating Your First Script](https://github.com/Abel-Gaming/FiveM-Script-Creator/tree/master/Creating%20Your%20First%20Script)"
+
+Video Tutorial: https://www.youtube.com/watch?v=_w_p5c8f5Ok
